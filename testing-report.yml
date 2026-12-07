@@ -9,23 +9,23 @@
 
 - summary: |
     Успешный поиск товаров по категории
-  status: pass
+  status: fail
 
 - summary: |
     Успешная фильтрация товаров по производителю
-  status: pass
+  status: fail
 
 - summary: |
     Успешная фильтрация товаров по признаку наличия
-  status: pass
+  status: fail
 
 - summary: |
     Успешная фильтрация товаров по цене
-  status: pass
+  status: fail
 
 - summary: |
     Успешная фильтрация товаров по нескольким фильтрам
-  status: pass
+  status: fail
 
 - summary: |
     Успешный просмотр информации о товаре на странице каталога
